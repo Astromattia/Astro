@@ -1,4 +1,7 @@
 streamlit>=1.32
 requests>=2.31
 skyfield>=1.49
-feedparser>=6.0
+astral>=3.2
+jplephem>=2.21
+
+
